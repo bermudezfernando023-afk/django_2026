@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Activos Fijos · Equipos TI</title>
+    <!-- Font Awesome 6 (gratuito) para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    
+</head>
+<body>
+    <!-- HEADER: solo contenido superior, sin lateral -->
+    <header class="app-header">
+        <div class="logo-area">
+            <div class="logo-icon"><i class="fas fa-laptop-medical"></i></div>
+            <div class="logo-text">
+                <h1>Activos Fijos TI</h1>
+                <span>control de equipos · mantenimiento · ubicación</span>
+            </div>
+        </div>
+        <div class="header-stats">
+            <div class="stat-item">
+                <i class="fas fa-desktop"></i>
+                <div class="stat-info">
+                    <small>Computadores</small>
+                    <strong>24</strong>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-laptop"></i>
+                <div class="stat-info">
+                    <small>Portátiles</small>
+                    <strong>31</strong>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-tools"></i>
+                <div class="stat-info">
+                    <small>Mantenimiento</small>
+                    <strong>7</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN (body) sin barras laterales -->
+    <main class="app-main">
+        <!-- toolbar con botón para nuevo equipo (también podría llevar a otra página) -->
+        <div class="action-toolbar">
+                </tbody>
+            </table>
+            <!-- mensaje sutil de más acciones -->
+            <div style="margin-top: 1.8rem; text-align: center; color: #5c6f87;">
+                <i class="fas fa-arrow-up" style="margin-right: 6px;"></i> Cada equipo tiene un botón para gestionar mantenimiento, ubicación o responsable.
+            
+    </main>
+
+    <!-- FOOTER (sin barras laterales, solo información) -->
+    <footer class="app-footer">
+        <div>© 2025 · Programa de Control de Activos Fijos · v2.1</div>
+        <div class="footer-links">
+            <a href="#reportes"><i class="fas fa-file-alt"></i> Reportes</a>
+            <a href="#mantenimiento"><i class="fas fa-wrench"></i> Mantenimiento</a>
+            <a href="#ubicaciones"><i class="fas fa-location-dot"></i> Ubicaciones</a>
+            <a href="#usuarios"><i class="fas fa-users"></i> Responsables</a>
+        </div>
+    </footer>
+
+    <!-- Pequeña simulación: botón de registro en la toolbar también lleva a otra página (solo anclas) -->
+    <script>
+        // Solo para que el botón "registrar nuevo equipo" también simule navegación (sin función real)
+        document.querySelector('.btn-primary').addEventListener('click', function(e) {
+            if (this.getAttribute('onclick')) return; // ya tiene onclick
+            window.location.href = '#nuevo-registro';
+        });
+    </script>
+</body>
+</html>
